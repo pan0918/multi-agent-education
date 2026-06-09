@@ -1,0 +1,1946 @@
+{
+  "sessions": [
+    {
+      "id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "knowledge_id": "statistics",
+      "title": "我现在想要学习一下大数定律，请你仔细给我讲一下",
+      "created_at": "2026-06-09T15:35:54.567954",
+      "updated_at": "2026-06-09T15:42:07.006064",
+      "message_count": 28,
+      "latest_message": "你已经尝试了3次，很棒！想想数据统计的核心——如何用图表或数字描述一组数据的特点？试试从“平均数”和“范围”入手。加油！",
+      "latest_progress": {
+        "total_knowledge_points": 1,
+        "avg_mastery": 0.44375884517407294,
+        "total_attempts": 3,
+        "total_correct": 2,
+        "accuracy": 0.6666666666666666,
+        "level_distribution": {
+          "developing": 1
+        }
+      }
+    },
+    {
+      "id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "knowledge_id": "trig_basic",
+      "title": "用三角函数计算一个三角形面积的公式是什么？",
+      "created_at": "2026-06-09T15:42:16.290323",
+      "updated_at": "2026-06-09T15:47:52.292739",
+      "message_count": 20,
+      "latest_message": "真棒！那再考你一个小问题：要是仰角变成60°，楼高会变多少呢？试试看，tan60°记住是√3≈1.732哦。",
+      "latest_progress": {
+        "total_knowledge_points": 2,
+        "avg_mastery": 0.31481733076522145,
+        "total_attempts": 7,
+        "total_correct": 3,
+        "accuracy": 0.42857142857142855,
+        "level_distribution": {
+          "developing": 1,
+          "beginner": 1
+        }
+      }
+    },
+    {
+      "id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "knowledge_id": "logic",
+      "title": "我想了解一下充分条件和必要条件都是什么，他们的区别在哪里",
+      "created_at": "2026-06-09T15:48:01.205968",
+      "updated_at": "2026-06-09T15:56:20.330781",
+      "message_count": 13,
+      "latest_message": "太好了！自己悟出来的感觉最棒啦！想不想试一道新题：“如果下雨，那么地湿”——你能判断“下雨”是“地湿”的什么条件吗？",
+      "latest_progress": {
+        "total_knowledge_points": 3,
+        "avg_mastery": 0.2637594990489604,
+        "total_attempts": 8,
+        "total_correct": 3,
+        "accuracy": 0.375,
+        "level_distribution": {
+          "developing": 1,
+          "beginner": 2
+        }
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "62c0c3b1-422e-470f-905f-0fe4ea082a9c",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我现在想要学习一下大数定律，请你仔细给我讲一下",
+      "timestamp": "2026-06-09T15:35:54.568897",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "1c7dc745-f6fe-4a8f-9726-a20792860954",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "没问题！我们先聊聊基础：你知道“概率”和“平均值”是什么意思吗？比如抛硬币，正反面概率各一半——抛的次数越多，正面出现的比例会越接近50%。这就是大数定律的核心。现在试想：抛10次硬币，可能正面只出现2次（20%），但如果抛1000次呢？你觉得结果会更接近50%吗？",
+      "timestamp": "2026-06-09T15:35:57.133760",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "257dc024-ccce-4431-ac05-3771e6a95237",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "baf5b6bb-5b8a-437f-8883-d67b8cd77bb3",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我觉得会非常接近于50%",
+      "timestamp": "2026-06-09T15:36:20.525251",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "fe48a178-0120-42e3-af52-5722c371850d",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "完全正确！这就是大数定律的核心——样本越大，结果越稳定。就像你煮一锅汤，只尝一口可能不准，但多尝几口就能尝出真实味道。现在试试这个：假设一个骰子掷出6的概率是1/6，你觉得掷600次后，出现6的次数大约会是几次？",
+      "timestamp": "2026-06-09T15:36:23.033572",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "0d0f0324-3bc2-4263-8c4d-36240fc5b89e",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "22e904ea-b7f2-4760-b7a9-b7bf47eba675",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "100次",
+      "timestamp": "2026-06-09T15:36:46.247986",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "9ea29d33-ad23-4db7-b1ad-9220c2b0d5b7",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "好！那如果实际掷了601次，出现6的次数是98次，你认为是正常波动还是“系统偏差”？想想抛硬币的例子——次数越多，误差百分比是变大还是变小？",
+      "timestamp": "2026-06-09T15:36:49.763480",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "53e7baac-2b0a-4d9a-876f-891ac4be1c11",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "16fd84e6-fb9e-4fc1-85f3-6be95fff29b0",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "“系统偏差”？我不知道",
+      "timestamp": "2026-06-09T15:37:27.179151",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "490e1d1f-681c-457a-bd26-321c90293d29",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "简单说：抛600次硬币，你期望300次正面，实际可能295或305——这叫随机波动。但要是每次都只有280次左右，那就可能是硬币有问题，这叫系统偏差。正常的误差会随次数增多比例变小，系统偏差不会。",
+      "timestamp": "2026-06-09T15:37:30.964383",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "9883bb2e-2a37-4824-a4b8-ae7f148c27cf",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "proficient"
+      }
+    },
+    {
+      "id": "e33af5e9-4f35-4173-a1c7-ffad14f5e246",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "哦哦我明白了",
+      "timestamp": "2026-06-09T15:37:58.369522",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "9c510ba3-1b66-4dcb-90a7-07b1ffd79640",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "那你能用自己的话，举个生活里的例子区分这两者吗？比如投篮命中率。",
+      "timestamp": "2026-06-09T15:38:00.594828",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "f190df90-c81f-4e21-bfd5-6d095ceef236",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "5c556f5f-4a69-4ca8-9958-e8336de361ed",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我三分命中率是50%，我投100个篮能中50个",
+      "timestamp": "2026-06-09T15:38:53.220844",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "06d1adbe-76e4-4bc4-adaf-400c965072da",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "那你觉得实际投100个，结果一定会恰好中50个吗？有没有可能出现45或55个？这算正常波动还是系统偏差？",
+      "timestamp": "2026-06-09T15:38:57.052962",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "71124560-80ab-46a6-a854-8ef8c538c2d1",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "fae6fc29-0f2d-46af-9085-0814e5887a1f",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "有可能的，这应该算是正常波动了",
+      "timestamp": "2026-06-09T15:39:16.625645",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "7f01ad13-4507-4bba-8b00-001d9495ab9f",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "对，那如果某人投100次只中30次，你还能说这是正常波动吗？判断“大不大”的关键是什么？",
+      "timestamp": "2026-06-09T15:39:20.158521",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "ee0e15ae-5e6d-4fa4-ab9c-334548daf467",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "b98e3904-dc93-47ae-827e-0ec35ddbfb92",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "不能吧，我不知道怎么判断“大不大”",
+      "timestamp": "2026-06-09T15:39:43.644024",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "296871ea-99e5-4072-9104-b4c221e7e8e6",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "那你想，如果命中率是50%，投100次，期望是50个，但实际结果偏离多少才算“正常”？可以回忆一下统计学里衡量波动大小的那个指标。",
+      "timestamp": "2026-06-09T15:39:46.803251",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "c5bee4bc-6046-4dea-a383-fb1fa8305857",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "b5aea69a-ee9b-411f-aed4-a0bee72afeae",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "统计学里衡量波动大小的那个指标是什么？",
+      "timestamp": "2026-06-09T15:40:10.584229",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "767a2f4d-bdfc-48a8-b519-dc613c7b595e",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你说到关键了——我们常用来衡量数据波动大小的指标，比如“标准差”或“方差”，你听说过吗？用它们可以算出偏离期望多远算“异常”。",
+      "timestamp": "2026-06-09T15:40:15.487487",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "abbe1742-0683-4cf8-a487-c22101ab9dc0",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "fa59e984-5d2b-490d-9765-ded25c0c5743",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我不知道，没有学习过",
+      "timestamp": "2026-06-09T15:40:27.999879",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "d8e5d868-8ecd-46c2-96ae-aaab6c081e96",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "没关系。那你先想想——投100次只中30次，跟预期的50次差了多少？你觉得这个差别算普遍吗？平时你见过投篮这么不准的人吗？",
+      "timestamp": "2026-06-09T15:40:32.267871",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "99b7a18a-0c09-4ca9-9a36-140af3b36150",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "3a82c059-31eb-400c-9d26-837cf68bed05",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "不普遍吧",
+      "timestamp": "2026-06-09T15:40:46.358933",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "ee73b637-f115-482f-982e-705866e9ef84",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "对，直觉告诉你这不普遍。那如果换成一个硬币，投100次正面只出现30次，你还会觉得正常吗？是什么让你觉得“不对劲”？",
+      "timestamp": "2026-06-09T15:40:49.279220",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "12967a77-7bc7-473e-a92a-9d85f3749b01",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "4cc9df47-f7e6-420a-a2e5-3f04b4ba7793",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我想再深入理解这个知识点。",
+      "timestamp": "2026-06-09T15:40:53.682078",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "917d6438-bd23-470a-8e39-5253149de268",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "好，你已经察觉到“不普遍”靠直觉不够。那不如想想：如果我们能算出“一般偏离多少算正常”，比如大多数结果落在某个范围内——你认为这个范围该怎么界定？",
+      "timestamp": "2026-06-09T15:40:57.607018",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "032ea9a7-cb34-4257-be6f-c2aebe4895d0",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "5c49e470-f8d7-432c-8cbb-a1a623c6ff52",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你的思路不错！尝试想想：在统计中，我们如何从一组数据里找到“代表”？比如平均数、中位数、众数，它们各自有什么特点？选哪个更合适？加油，你离突破只差一步！",
+      "timestamp": "2026-06-09T15:41:10.123915",
+      "knowledge_id": "statistics",
+      "agent_source": "HintAgent",
+      "metadata": {
+        "event_id": "39d866bf-faf6-4d9c-8e2d-6adc7348dcf0",
+        "event_type": "hint.response",
+        "hint_level": 1,
+        "hint_level_name": "metacognitive"
+      }
+    },
+    {
+      "id": "6b90c4b9-3472-49ed-a29b-fe3a2c78b654",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "选中位数更合适？",
+      "timestamp": "2026-06-09T15:41:51.860304",
+      "knowledge_id": "statistics",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "6541e278-7c51-40a0-b4bb-4ddece244739",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "如果有极端值（比如非常高或非常低的数据），平均数容易“跑偏”，中位数更稳。你能举个例子说明什么数据适合中位数吗？",
+      "timestamp": "2026-06-09T15:41:54.188168",
+      "knowledge_id": "statistics",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "2f89212d-0e5d-46f7-9064-e20710ae5626",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "7685048b-2696-4162-ba15-7bc431870ca7",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你已经尝试了3次，很棒！想想数据统计的核心——如何用图表或数字描述一组数据的特点？试试从“平均数”和“范围”入手。加油！",
+      "timestamp": "2026-06-09T15:42:06.999173",
+      "knowledge_id": "statistics",
+      "agent_source": "HintAgent",
+      "metadata": {
+        "event_id": "c1ef485d-dcdd-45b9-987c-1740d8d4b4e4",
+        "event_type": "hint.response",
+        "hint_level": 1,
+        "hint_level_name": "metacognitive"
+      }
+    },
+    {
+      "id": "3fcba1ce-8e06-4371-847f-651abafe960e",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "用三角函数计算一个三角形面积的公式是什么？",
+      "timestamp": "2026-06-09T15:43:07.827029",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "0ed03987-c5af-4fc2-a78d-713afb3fd0b9",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你知道吗？三角形面积通常是用底×高÷2来算的。但如果没有高，只知道两条边和它们的夹角，就可以用三角函数帮忙！就像切披萨，知道两边和中间的角度，就能算出面积。试试这个：一个三角形两边长3和4，夹角60°，你能算出面积吗？",
+      "timestamp": "2026-06-09T15:43:12.525301",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "e0f0add0-de74-49dd-a092-b024cff2fd8e",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "d67e2bd7-90fc-46d7-b12e-c4e5cc3d0d0b",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "是3吗？我记混了公式是用si n",
+      "timestamp": "2026-06-09T15:43:52.529203",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "1774d05b-7da0-4509-9b48-f91386e0ebd4",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你记对了，公式里用sin！面积=1/2×两边长×夹角的正弦。试试算sin60°的值，再代入看看结果是多少？",
+      "timestamp": "2026-06-09T15:43:57.390839",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "b9c18003-1b5a-429f-9751-34ed853e0801",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "d74d2d54-fdd2-4952-aa03-896d3cb5d6f9",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "3？我不知道怎么计算sin60",
+      "timestamp": "2026-06-09T15:44:21.148823",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "0c4816df-da2f-4d41-b533-d22c0e0ad02b",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "别急！记住一个窍门：画一个30°-60°-90°的直角三角形，边长比是1:√3:2。sin60°等于对边比斜边，就是√3/2。所以面积=1/2×3×4×√3/2 = 3√3。现在试试不用计算器，能理解这个推导吗？",
+      "timestamp": "2026-06-09T15:44:24.104691",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "2dfaacfa-20ba-4992-83e5-c6285484227a",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "3895a8c3-d216-467e-a1dc-1ab2d2c8fc21",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我明白了，那三角函数还有什么神奇的地方吗？",
+      "timestamp": "2026-06-09T15:44:58.222108",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "9370bf44-7070-4efe-ae8c-2f9c4bebf777",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "三角函数还能帮我们测量高楼高度呢！比如站在远处，用仰角和距离就能算出楼有多高，像用影子猜身高一样神奇。下次抬头看摩天大楼时，可以想想这个秘密哦！",
+      "timestamp": "2026-06-09T15:45:01.316566",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "d872e22e-1f97-4b5b-92d2-743be4ee2774",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "2dd88617-ff9c-458f-9887-2f274cdec39c",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我想再深入理解这个知识点。",
+      "timestamp": "2026-06-09T15:45:07.073393",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "b02e0eed-0151-4c8b-9ab9-a890b93ac1ab",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "好！先考考你：钟摆左右摇摆时，高度变化是不是和角度有关？其实sin值就像秋千离地高度和绳子长度的比例。试着画一个30°的直角三角形，写出sin30°=？如果会了，我马上教你用正弦测量山的高度！",
+      "timestamp": "2026-06-09T15:45:10.449175",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "85f0e20a-056f-41c8-9075-582ff7228094",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "2b5c27d6-9778-4132-b7e3-f5691e027b9b",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "1/2吧",
+      "timestamp": "2026-06-09T15:45:24.619379",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "147da654-063a-4d2c-873c-d7b97eafe90e",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "没错！你答对了。现在想象一根旗杆，你站在30米外，用手机测出仰角30°，旗杆高=30×tan30°=30×√3/3≈17.3米。试试用这个思路设计一道测树高的题？",
+      "timestamp": "2026-06-09T15:45:27.077070",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "983c8aa0-b9cd-4ba1-9146-b472fa3e6b21",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "6716c1d8-2427-4ffa-8bdc-552ebbdcd269",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我不会出题，还是你给我出题我来解答吧",
+      "timestamp": "2026-06-09T15:46:12.228657",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "d89d9908-b964-413a-8fee-61bcafabc4c4",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "好，那请你测一栋楼高：你站在离楼底40米处，测得楼顶仰角为45°。楼高多少？提示：先想哪个三角函数能联系对边和邻边？",
+      "timestamp": "2026-06-09T15:46:15.111938",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "22bfc8b7-0316-4e53-a45f-719813dd4daa",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "fdf177b2-9020-482d-a00c-c38f911e869c",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "60？",
+      "timestamp": "2026-06-09T15:46:43.100068",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "02556492-1746-4cdf-acc4-dc3c069906d2",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "45°的tan值是1，不是60哦。想想tan45°等于多少？你算算40乘这个数是多少？",
+      "timestamp": "2026-06-09T15:46:45.294322",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "60e9a7bd-912d-4869-8c27-171da337ecdf",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "developing"
+      }
+    },
+    {
+      "id": "93860369-a67b-4dba-a01c-971cb2f44129",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "tan45是1/2？我不知道怎么计算",
+      "timestamp": "2026-06-09T15:47:22.948182",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "84f1a436-c541-45af-98b5-d799eeb17d0d",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "tan45°不是1/2哦。你想想等腰直角三角形，两条直角边一样长，对边÷邻边就是1。比如两条边都是1米，tan45°=1÷1=1。记住这个特例就行！",
+      "timestamp": "2026-06-09T15:47:25.398087",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "0f583a16-512b-4b7e-ae7d-41935a597075",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "68aff8c5-d68c-43cc-bd76-325f4889da9e",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "哦哦好的我明白了",
+      "timestamp": "2026-06-09T15:47:49.941787",
+      "knowledge_id": "trig_basic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "b64c32bc-9485-4257-9f1c-04b57308f33f",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "真棒！那再考你一个小问题：要是仰角变成60°，楼高会变多少呢？试试看，tan60°记住是√3≈1.732哦。",
+      "timestamp": "2026-06-09T15:47:52.283979",
+      "knowledge_id": "trig_basic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "264b930f-bf02-4ea9-a8b2-9b13a8a89e5a",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "cff2c787-24ee-4c2a-bd5a-72547fcb97aa",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我想了解一下充分条件和必要条件都是什么，他们的区别在哪里？",
+      "timestamp": "2026-06-09T15:49:24.385375",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "46581a6f-5dd9-40c8-b54f-0eaabb6c0bc2",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "别急，我们先打个比方：如果我说“今天下雨了（A）”，那么“地湿了（B）”就一定会发生。这里A就是B的充分条件，B是A的必要条件。你能根据这个关系，想想“天晴了”和“地上没水”之间谁是谁的条件吗？",
+      "timestamp": "2026-06-09T15:49:27.765358",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "6fcec657-9122-4064-8ae4-9f57d51b7bca",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "ea1c59b7-d566-4432-82d9-9b231beebc57",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "天晴了是地上没水的必要条件？",
+      "timestamp": "2026-06-09T15:50:29.003147",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "45d13895-80ce-4382-9ec4-3a4f1d49ccae",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你的思考方向对啦！不过再仔细看看：“天晴了”是“地上没水”的充分条件吗？其实反过来想想——如果地上没水，能肯定天晴了吗？（比如可能只是被擦干了）是不是发现关系更复杂了？我们回到之前“下雨推地湿”的例子，试着重新判断看看？",
+      "timestamp": "2026-06-09T15:50:33.268319",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "ec41f106-ddd2-40d4-ab8a-845a08ed07fe",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "not_started"
+      }
+    },
+    {
+      "id": "6bceba0a-f237-43d3-9582-1b93c9613f88",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你已经知道命题的真假判断是关键！试试用“如果-那么”的句式，想想逆否命题与原命题的关系，能帮你理清思路。继续加油！",
+      "timestamp": "2026-06-09T15:51:07.912551",
+      "knowledge_id": "logic",
+      "agent_source": "HintAgent",
+      "metadata": {
+        "event_id": "5127fab9-62fa-4ae3-92cf-a0c10be152c3",
+        "event_type": "hint.response",
+        "hint_level": 1,
+        "hint_level_name": "metacognitive"
+      }
+    },
+    {
+      "id": "1d9d0bf7-bf98-4a51-b2fc-8963389eda2d",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "太复杂了我不会，还是你给我解释吧",
+      "timestamp": "2026-06-09T15:51:25.486338",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "8014c052-7bd4-4bb5-ac72-ce31a753a1a3",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "好的，我们换个更简单的比喻：比如“有驾照”和“能开车”。如果有驾照（A），就一定能开车（B）吗？对，但反过来，能开车不一定有驾照（比如在练车场）。所以A是B的充分条件，B是A的必要条件。现在你试着说：“如果…那么…”来判断一下？",
+      "timestamp": "2026-06-09T15:51:28.470587",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "e0c80bd0-2df3-4ecc-879b-7a232f876cb0",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "fd45d51c-d950-4ce7-ae5f-5b4c76a81964",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "如果天晴了，那么地上没水？",
+      "timestamp": "2026-06-09T15:55:36.293394",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "de3cab83-2967-48cd-8993-23919eba6a67",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你这句话说得很对！把关系整理成了“如果…那么…”的句式，非常棒。现在看看这个命题是否成立：天晴了，地上就一定没水吗？想想雨后初晴的场景——太阳出来了，但地上还有积水。是不是发现这个命题不一定成立？所以“天晴了”不是“地上没水”的充分条件，反过来看，地上没水时天必然晴了吗？",
+      "timestamp": "2026-06-09T15:55:40.868529",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "0605ea50-9686-4c22-8872-c5e65bb81ef8",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "c1d9ae33-dc7a-4d48-8e79-601e0c2f7906",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "不一定，可能是阴天",
+      "timestamp": "2026-06-09T15:56:05.405222",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "605f6273-46ca-40df-a1c7-854054e86b17",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "你说得对！地上没水时，可能是阴天，也可能是晴天。所以“天晴”和“地上没水”既不是充分条件，也不是必要条件——两者没有必然关系。你今天已经能独立判断了，进步很大！",
+      "timestamp": "2026-06-09T15:56:08.136520",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "ef5e8dcd-9d63-42af-85c7-886794a8bdab",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    },
+    {
+      "id": "0944a37f-bdae-453a-9a8c-7bf49cd8d7d3",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "user",
+      "content": "我去我懂了！",
+      "timestamp": "2026-06-09T15:56:17.910749",
+      "knowledge_id": "logic",
+      "agent_source": null,
+      "metadata": {}
+    },
+    {
+      "id": "705d467f-0152-43a7-940f-e9239ef1280c",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "role": "assistant",
+      "content": "太好了！自己悟出来的感觉最棒啦！想不想试一道新题：“如果下雨，那么地湿”——你能判断“下雨”是“地湿”的什么条件吗？",
+      "timestamp": "2026-06-09T15:56:20.319946",
+      "knowledge_id": "logic",
+      "agent_source": "TutorAgent",
+      "metadata": {
+        "event_id": "6268c492-f190-441b-af22-7fb8bb497602",
+        "event_type": "tutor.teaching_response",
+        "mastery": null,
+        "difficulty_level": "beginner"
+      }
+    }
+  ],
+  "progress_snapshots": [
+    {
+      "id": "33230a17-3a76-422d-a6bd-3b012990493f",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:35:57.137266",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.1,
+          "total_attempts": 0,
+          "total_correct": 0,
+          "accuracy": 0.0,
+          "level_distribution": {
+            "not_started": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "dfff1002-8c99-481f-ac7d-10cb454dfa57",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:36:23.037244",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.1,
+          "total_attempts": 0,
+          "total_correct": 0,
+          "accuracy": 0.0,
+          "level_distribution": {
+            "not_started": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "eca11bbd-701f-49a0-92f5-adc422d82548",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:36:25.038240",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.43333333333333335,
+          "total_attempts": 1,
+          "total_correct": 1,
+          "accuracy": 1.0,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "bc052e5a-5732-43c4-b951-45e6bdbf0b5b",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:36:49.766913",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.43333333333333335,
+          "total_attempts": 1,
+          "total_correct": 1,
+          "accuracy": 1.0,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "0581a8e5-9454-40f8-9329-714c4b0ff210",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:36:53.253201",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.8086092715231787,
+          "total_attempts": 2,
+          "total_correct": 2,
+          "accuracy": 1.0,
+          "level_distribution": {
+            "proficient": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "220dbf31-9e84-4a1e-8314-758387d5c900",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:37:30.968709",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.8086092715231787,
+          "total_attempts": 2,
+          "total_correct": 2,
+          "accuracy": 1.0,
+          "level_distribution": {
+            "proficient": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "210e230a-e5c2-4cc5-a1f9-75234ed78cdf",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:37:35.601407",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "82efe523-2691-4be2-9815-267a08d50a1a",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:38:00.598821",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "d01d1da0-9745-431e-8a42-31ba5fea4baa",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:38:57.057705",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "bd72d3ca-5efd-48a4-b647-08d85fcbb8e4",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:39:20.163354",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "19aa8757-1c90-4230-a406-09fb9ef8892b",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:39:46.809472",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "2bb5242b-08d0-4740-97c2-4b9219263436",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:40:15.493096",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "b603e851-2e9d-40fd-ac62-0cfbe4e2a7ac",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:40:32.273369",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "d79f39d0-348b-42cd-9cc7-7d4372a99bbd",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:40:49.284769",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "f2d6bbdd-09e6-4599-9dfd-a04bccfa4e73",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:40:57.612625",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "c82a89bc-8db9-4199-b4d9-db4bffd95916",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:41:10.129292",
+      "reason": "hint",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "5d954bd4-b505-4244-91fe-85a3795eadb6",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:41:54.194432",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "41deea18-e9b2-429b-8482-e86eff1a3a21",
+      "session_id": "900d49b0-f2e4-474b-80c6-d7e50c07f469",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:42:07.006064",
+      "reason": "hint",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 1,
+          "avg_mastery": 0.44375884517407294,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "e0aac0da-be8b-4d8d-bbea-3f7daf284005",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:43:12.531525",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.27187942258703646,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1,
+            "not_started": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "b84bb2d5-6ebf-46a5-a40a-20ebb551505a",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:43:57.397519",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.27187942258703646,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1,
+            "not_started": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "88f7d844-6a7b-43cb-9e6f-1941be7f683d",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:44:24.111761",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.27187942258703646,
+          "total_attempts": 3,
+          "total_correct": 2,
+          "accuracy": 0.6666666666666666,
+          "level_distribution": {
+            "developing": 1,
+            "not_started": 1
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "a67a91c4-74b2-44d9-b928-b7af6302e56b",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:44:25.688614",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.30270134039525565,
+          "total_attempts": 4,
+          "total_correct": 2,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.16164383561643833
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "77af67a8-136a-4a1c-9c9a-dffe7ef58d0d",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:45:01.324763",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.30270134039525565,
+          "total_attempts": 4,
+          "total_correct": 2,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.16164383561643833
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "b1056a50-9c1f-4a5d-bd7f-5db7ba2fe256",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:45:10.457322",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.30270134039525565,
+          "total_attempts": 4,
+          "total_correct": 2,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.16164383561643833
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "ad3a1efe-e81b-45ab-b253-beacefd48b21",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:45:27.084583",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.30270134039525565,
+          "total_attempts": 4,
+          "total_correct": 2,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.16164383561643833
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "5872f05c-6335-4afc-9764-a7051b4ab683",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:45:29.374413",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.4943203674689262,
+          "total_attempts": 5,
+          "total_correct": 3,
+          "accuracy": 0.6,
+          "level_distribution": {
+            "developing": 2
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "d37c35a6-6aca-45fa-92b3-8c0c7a7c8eda",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:46:15.122228",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.4943203674689262,
+          "total_attempts": 5,
+          "total_correct": 3,
+          "accuracy": 0.6,
+          "level_distribution": {
+            "developing": 2
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "4d738727-6b91-4184-afb6-bfdc47581d01",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:46:45.302317",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.4943203674689262,
+          "total_attempts": 5,
+          "total_correct": 3,
+          "accuracy": 0.6,
+          "level_distribution": {
+            "developing": 2
+          }
+        },
+        "weak_points": [],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "1e7bfdb5-5bfa-4c33-a184-3bac09c1e652",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:46:47.540718",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.3522029741295496,
+          "total_attempts": 6,
+          "total_correct": 3,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.2606471030850263
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "ac74bcb0-7e25-44fb-9050-9275cb959fe9",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:47:25.406958",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.3522029741295496,
+          "total_attempts": 6,
+          "total_correct": 3,
+          "accuracy": 0.5,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.2606471030850263
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "f72eed43-f77f-4f26-ad48-b6b14826a0c4",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:47:29.839113",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.31481733076522145,
+          "total_attempts": 7,
+          "total_correct": 3,
+          "accuracy": 0.42857142857142855,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "702eebe2-3ddf-4bb1-b16c-982be524e374",
+      "session_id": "81b10329-7d33-47a8-897d-f5636afd5b65",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:47:52.292739",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 2,
+          "avg_mastery": 0.31481733076522145,
+          "total_attempts": 7,
+          "total_correct": 3,
+          "accuracy": 0.42857142857142855,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "cdd47ba5-3d5c-4187-a710-5051fd63b32c",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:49:27.774713",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.24321155384348095,
+          "total_attempts": 7,
+          "total_correct": 3,
+          "accuracy": 0.42857142857142855,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1,
+            "not_started": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "0de18bbc-a3c5-46eb-a549-ec834f0a46de",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:50:33.277766",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.24321155384348095,
+          "total_attempts": 7,
+          "total_correct": 3,
+          "accuracy": 0.42857142857142855,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 1,
+            "not_started": 1
+          }
+        },
+        "weak_points": [
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "022e3d3f-be6e-43c1-ac78-07b3c6810fae",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:50:40.173708",
+      "reason": "submission",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "1439307f-e7f7-4192-ae53-ce3d3ddd19f1",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:51:07.922860",
+      "reason": "hint",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "00b5ec94-35c5-4acf-a4be-b9124f88c5ef",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:51:28.480018",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "7d092653-43d3-4498-a712-4e1569e49998",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:55:40.880539",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "0190921c-2afe-493f-a5a6-6d4607255ac7",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:56:08.147206",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    },
+    {
+      "id": "b54459e6-c5ee-42c9-b55a-8c62cb9d7ba5",
+      "session_id": "201f43ef-c5c0-4ccf-b4e9-0962f75c6446",
+      "learner_id": "student_001",
+      "created_at": "2026-06-09T15:56:20.330781",
+      "reason": "message",
+      "progress": {
+        "learner_id": "student_001",
+        "progress": {
+          "total_knowledge_points": 3,
+          "avg_mastery": 0.2637594990489604,
+          "total_attempts": 8,
+          "total_correct": 3,
+          "accuracy": 0.375,
+          "level_distribution": {
+            "developing": 1,
+            "beginner": 2
+          }
+        },
+        "weak_points": [
+          {
+            "id": "logic",
+            "mastery": 0.16164383561643833
+          },
+          {
+            "id": "trig_basic",
+            "mastery": 0.18587581635637002
+          }
+        ],
+        "strong_points": []
+      }
+    }
+  ],
+  "learner_models": {
+    "student_001": {
+      "learner_id": "student_001",
+      "knowledge_states": {
+        "statistics": {
+          "knowledge_id": "statistics",
+          "mastery": 0.44375884517407294,
+          "alpha": 3.0,
+          "beta": 10.0,
+          "attempts": 3,
+          "correct_count": 2,
+          "last_attempt": "2026-06-09T15:37:35.599014",
+          "streak": 0
+        },
+        "trig_basic": {
+          "knowledge_id": "trig_basic",
+          "mastery": 0.18587581635637002,
+          "alpha": 2.0,
+          "beta": 12.0,
+          "attempts": 4,
+          "correct_count": 1,
+          "last_attempt": "2026-06-09T15:47:29.830203",
+          "streak": 0
+        },
+        "logic": {
+          "knowledge_id": "logic",
+          "mastery": 0.16164383561643833,
+          "alpha": 1.0,
+          "beta": 10.0,
+          "attempts": 1,
+          "correct_count": 0,
+          "last_attempt": "2026-06-09T15:50:40.168523",
+          "streak": 0
+        }
+      },
+      "total_interactions": 8,
+      "session_start": "2026-06-09T15:35:54.569346",
+      "metadata": {}
+    }
+  }
+}

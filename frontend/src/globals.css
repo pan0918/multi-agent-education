@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+:root {
+  --dt-bg: #f7f3ee;
+  --dt-panel: #fffdfb;
+  --dt-card: #fffefd;
+  --dt-card-soft: #fbf7f2;
+  --dt-line: #eadfd5;
+  --dt-line-strong: #decfc2;
+  --dt-text: #2b211b;
+  --dt-muted: #746760;
+  --dt-faint: #9d918a;
+  --dt-orange: #d35a1f;
+  --dt-orange-dark: #b74412;
+  --dt-orange-soft: #fff1e8;
+  --dt-green: #238a58;
+  --dt-blue: #2368b8;
+  --dt-purple: #7651c9;
+  --dt-red: #d9472f;
+  --dt-shadow: 0 18px 42px rgba(96, 61, 36, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 7% 0%, rgba(211, 90, 31, 0.06), transparent 26%),
+    linear-gradient(180deg, #fbf8f4 0%, var(--dt-bg) 100%);
+  color: var(--dt-text);
+  font-family: "SF Pro Display", "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9ccc1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c7b5a8;
+}
+
+.dt-shell {
+  background: var(--dt-panel);
+  border: 1px solid var(--dt-line);
+  box-shadow: var(--dt-shadow);
+}
+
+.dt-card {
+  background: var(--dt-card);
+  border: 1px solid var(--dt-line);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(96, 61, 36, 0.035);
+}
+
+.dt-soft-card {
+  background: var(--dt-card-soft);
+  border: 1px solid var(--dt-line);
+  border-radius: 14px;
+}
+
+.dt-input {
+  width: 100%;
+  border: 1px solid var(--dt-line-strong);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--dt-text);
+  outline: none;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.dt-input:focus {
+  border-color: rgba(211, 90, 31, 0.48);
+  box-shadow: 0 0 0 3px rgba(211, 90, 31, 0.09);
+}
+
+.dt-btn-primary {
+  background: linear-gradient(180deg, #db682f 0%, #c94f18 100%);
+  color: white;
+  border: 1px solid rgba(180, 68, 18, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(201, 79, 24, 0.2);
+}
+
+.dt-btn-ghost {
+  background: #fff;
+  color: var(--dt-muted);
+  border: 1px solid var(--dt-line);
+  border-radius: 10px;
+}
+
+@keyframes dtFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: dtFadeIn 0.24s ease-out;
+}
